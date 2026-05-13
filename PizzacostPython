@@ -1,0 +1,29 @@
+# Greet the user
+print("Welcome to the Mignonne's pizza shop!")
+
+
+# Ask the user to enter the size of the pizza
+diameter = int(input(" Enter the diameter of the pizza in inches: "))
+
+
+# Declare contents
+RENTAL_COST = 1
+Materials = 0.5
+LABOR_COST = 0.75
+HST= 0.13
+
+
+
+#Calculate the subtotal
+subtotal = RENTAL_COST + LABOR_COST + (Materials * diameter)
+
+#Calculate the tax
+tax = subtotal * HST
+
+
+#Calculate the total cost
+total_cost = subtotal + tax
+
+
+# Display the subtotal, tax, and total cost to the user
+print("The total cost of the pizza is: ${:.2f}".format(total_cost))
